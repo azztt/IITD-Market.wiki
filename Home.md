@@ -40,10 +40,6 @@ The proposed schemas for each of the above documents are as follows:
             ref: 'Review'
         }
     ],
-    rating: {
-        type: Number,
-        default: 0,
-    },
 }
 ```
 
