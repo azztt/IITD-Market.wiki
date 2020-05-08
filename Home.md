@@ -173,4 +173,5 @@ The proposed schemas for each of the above documents are as follows:
 }
 ```
 
+For various API endpoints and their implementation details see API Implementations
 
